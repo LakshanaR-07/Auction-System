@@ -1,0 +1,52 @@
+Auction started for item: laptop
+Waiting for 1 buyers to connect...
+Buyer connected: lakshu
+New bid by lakshu: 1000.0
+New bid by lakshu: 7000.0
+New bid by lakshu: 19999.0
+Time's up! Auction duration ended.
+Auction ended. Winner: lakshu with bid: 19999.0
+Auction started for item: laptop
+Waiting for 1 buyers to connect...
+Buyer connected: lakshurk
+New bid by lakshurk: 1000.0
+New bid by lakshurk: 5000.0
+New bid by lakshurk: 7000.0
+Time's up! Auction ended.
+Auction ended. Winner: lakshurk with bid: 7000.0
+Client error: Socket closed
+Auction started for item: laptop
+Waiting for 2 buyers to connect...
+Buyer connected: lakshurk
+Buyer connected: raj
+New bid by lakshurk: 1550.0
+New bid by raj: 2000.0
+New bid by lakshurk: 3000.0
+New bid by raj: 5000.0
+New bid by lakshurk: 7000.0
+Time's up! Auction ended.
+Auction ended. Winner: lakshurk with bid: 7000.0
+Client error: Socket closed
+Client error: Socket closed
+Auction started for item: la
+Waiting for 1 buyers to connect...
+Buyer connected: lakshu
+New bid by lakshu: 1000.0
+New bid by lakshu: 5000.0
+Auction started for item: lap
+Waiting for 1 buyers to connect...
+Buyer connected: shinu
+New bid by shinu: 10000.0
+New bid by shinu: 15000.0
+Auction started for item: laptop
+Waiting for 2 buyers to connect...
+Buyer connected: lakshurk
+New bid by lakshurk: 2000.0
+Time's up! Auction ended.
+Buyer connected: f1234566
+Auction ended. Winner: lakshurk with bid: 2000.0
+Client error: Socket closed
+Auction started for item: lap
+Waiting for 2 buyers to connect...
+Auction started for item: phone
+Waiting for 1 buyers to connect...
